@@ -1,4 +1,4 @@
-# Tom Long – The Time Adventure: Python engine user manual
+# Tom Long – The Time Adventure: Python Engine User Manual
 
 **TomLongEngine** is a new engine for the 1994 DOS adventure *Tom Long – The Time Adventure*. It plays the
 original game files on a modern computer (Windows, Linux, macOS), with no DOSBox. It reproduces the original
